@@ -135,7 +135,7 @@ export default function Home() {
               </BtnOutline>
             </Link>
             <a
-              href="https://github.com/shobhitgupta"
+              href="https://github.com/shoby63"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -155,7 +155,7 @@ export default function Home() {
               <Github size={16} />
             </a>
             <a
-              href="https://linkedin.com/in/shobhitgupta"
+              href="https://www.linkedin.com/in/shobhit-gupta-46873021b/"
               target="_blank"
               rel="noopener noreferrer"
               style={{
